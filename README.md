@@ -6,7 +6,7 @@
 
 Building responsive web interfaces with a focus on clear, practical user experiences. Open to Front-End opportunities in Cairo and remote, hybrid, or on-site roles.
 
-[GitHub](https://github.com/moaz-m-r-emier) · [LinkedIn](https://www.linkedin.com/)
+[GitHub](https://github.com/moaz-m-r-emier) · [LinkedIn](https://www.linkedin.com/in/moaz-emier-610713359/)
 
 </div>
 
