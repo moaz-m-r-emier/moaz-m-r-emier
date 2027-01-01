@@ -1,19 +1,45 @@
-# Hi, I'm Moaz 👋
+<div align="center">
 
-I'm a front-end developer focused on Angular, TypeScript, and JavaScript. I build responsive, user-friendly web experiences.
+# Moaz Mohamed Omier
 
-## Featured projects
+### Front-End Developer | Angular · TypeScript · JavaScript
 
-- **FreshCart** — Angular e-commerce project. [View repository](https://github.com/moaz-m-r-emier/E-Commerce-App)
-- **Social App** — Angular social application. [View repository](https://github.com/moaz-m-r-emier/Social-App-)
-- **Creativa Properties** — property-focused website project. [View repository](https://github.com/moaz-m-r-emier/Final-Creativa)
-- **Gymnastic Project** — gymnastics website project. [View repository](https://github.com/moaz-m-r-emier/Gymnastic-Project)
-- **Personal Portfolio** — portfolio website. [View repository](https://github.com/moaz-m-r-emier/my-portofolio)
+Building responsive web interfaces with a focus on clear, practical user experiences. Open to Front-End opportunities in Cairo and remote, hybrid, or on-site roles.
 
-## Technologies
+[GitHub](https://github.com/moaz-m-r-emier) · [LinkedIn](https://www.linkedin.com/)
 
-Angular · TypeScript · JavaScript · HTML · CSS
+</div>
+
+## Featured work
+
+- **FreshCart — E-commerce application**  
+  Angular project. [Explore the repository](https://github.com/moaz-m-r-emier/E-Commerce-App)
+
+- **Social — Social application**  
+  Angular project. [Explore the repository](https://github.com/moaz-m-r-emier/Social-App-)
+
+- **Property website — Creativa**  
+  [Explore the repository](https://github.com/moaz-m-r-emier/Final-Creativa)
+
+- **Gymnastics website**  
+  [Explore the repository](https://github.com/moaz-m-r-emier/Gymnastic-Project)
+
+- **Personal portfolio**  
+  [Explore the repository](https://github.com/moaz-m-r-emier/my-portofolio)
+
+## Skills
+
+Angular · TypeScript · JavaScript · HTML · CSS · Responsive UI · Git
+
+## Learning and experience
+
+- Front-End Development with Angular — DEPI
+- Web Designer program — NTI, 100% score
 
 ## GitHub activity
 
-My contribution graph and recent activity are available on my [GitHub profile](https://github.com/moaz-m-r-emier).
+See my [repositories](https://github.com/moaz-m-r-emier?tab=repositories) and [contribution activity](https://github.com/moaz-m-r-emier).
+
+---
+
+*Currently open to Front-End Developer opportunities.*
