@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Moaz 👋
 
-<!--
-**moaz-m-r-emier/moaz-m-r-emier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a front-end developer focused on Angular, TypeScript, and JavaScript. I build responsive, user-friendly web experiences.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **FreshCart** — Angular e-commerce project. [View repository](https://github.com/moaz-m-r-emier/E-Commerce-App)
+- **Social App** — Angular social application. [View repository](https://github.com/moaz-m-r-emier/Social-App-)
+- **Creativa Properties** — property-focused website project. [View repository](https://github.com/moaz-m-r-emier/Final-Creativa)
+- **Gymnastic Project** — gymnastics website project. [View repository](https://github.com/moaz-m-r-emier/Gymnastic-Project)
+- **Personal Portfolio** — portfolio website. [View repository](https://github.com/moaz-m-r-emier/my-portofolio)
+
+## Technologies
+
+Angular · TypeScript · JavaScript · HTML · CSS
+
+## GitHub activity
+
+My contribution graph and recent activity are available on my [GitHub profile](https://github.com/moaz-m-r-emier).
